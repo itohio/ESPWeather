@@ -103,6 +103,11 @@ Apart from builtin BME280 sensor the following are supported on I2C0 bus:
 
 TODO
 
+# Articles
+
+- [Building ESP8266 Weather station with BME280 (part 1)](https://itohi.com/blog/building-esp8266-weather-station-part-i/)
+- [Building ESP8266 Weather station with BME280 (part 2)](https://itohi.com/blog/building-esp8266-weather-station-part-ii/)
+
 # Versions
 ## Prototypes
 
